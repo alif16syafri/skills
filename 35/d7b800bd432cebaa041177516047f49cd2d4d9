@@ -1,0 +1,21 @@
+README.md
+  s_d3509d5c53939d::t_4c24130b3185a3 1-5
+skills/route-claude-workers/SKILL.md
+  s_d3509d5c53939d::t_eed9e140881581 1-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "35d7b800bd432cebaa041177516047f49cd2d4d9",
+  "prompts": {},
+  "sessions": {
+    "s_d3509d5c53939d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "727bc0d8-c750-44c3-960f-e3a2b037c6db",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "tix-muhammad-syafri <muhammad.syafri@tiket.com>"
+    }
+  }
+}
