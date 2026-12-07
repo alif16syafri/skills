@@ -1,0 +1,19 @@
+skills/agent-comms/SKILL.md
+  s_f452c6f134392a::t_f350cbbbbddb85 16,18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "5db67ebc54e342157389edb461ddac2302f62a77",
+  "prompts": {},
+  "sessions": {
+    "s_f452c6f134392a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f44-6bed-74f0-a88a-8016a9ee5007",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "tix-muhammad-syafri <muhammad.syafri@tiket.com>"
+    }
+  }
+}
