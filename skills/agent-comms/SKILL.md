@@ -10,7 +10,7 @@ Honor an explicit model choice. Otherwise choose by the judgment the task requir
 | Assignment | Claude model | Effort |
 |---|---|---|
 | Short extraction, classification, or summary | Haiku | low |
-| Well-specified coding with clear acceptance checks | Sonnet | medium |
+| Well-specified coding with clear acceptance checks | Sonnet | high |
 | Multi-step work with open decisions, routine independent review | Opus | medium |
 | Lead judgment, architecture, hard debugging, high-risk review | Opus | high |
 | Exceptional reasoning that specifically requires effort beyond high | Opus | xhigh |
