@@ -1,0 +1,19 @@
+skills/agent-comms/SKILL.md
+  s_f21f00efdcfba7::t_a921606c996504 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "d4b178d82800ef113038d94d60c0d6f56f157617",
+  "prompts": {},
+  "sessions": {
+    "s_f21f00efdcfba7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d1c69e58-20b5-4349-a1ea-22fdbd785f41",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "tix-muhammad-syafri <muhammad.syafri@tiket.com>"
+    }
+  }
+}
