@@ -1,0 +1,39 @@
+README.md
+  s_27c4916bcfa942::t_31c7503b2eb785 5
+skills/app-design-system/SKILL.md
+  s_27c4916bcfa942::t_2fde3a4c47a498 1-80
+skills/app-design-system/add-design-skills.sh
+  s_27c4916bcfa942::t_048f84990223ba 1-62
+skills/app-design-system/check-palette.mjs
+  s_27c4916bcfa942::t_0cc061c33a68d0 1-84
+skills/app-design-system/color.md
+  s_27c4916bcfa942::t_1d3a7199f23396 1-58
+skills/app-design-system/components.md
+  s_27c4916bcfa942::t_8d968982bb6f25 1-242
+skills/app-design-system/design-skills.md
+  s_27c4916bcfa942::t_b6dae1a9776780 1-60
+skills/app-design-system/foundations.md
+  s_27c4916bcfa942::t_4534288fa93773 1-100
+skills/app-design-system/starter.css
+  s_27c4916bcfa942::t_c30e09cc5dc7a6 1-170
+skills/app-design-system/structure.md
+  s_27c4916bcfa942::t_6dc9708dcd1378 1-187
+skills/app-design-system/words.md
+  s_27c4916bcfa942::t_7fd21d61deb167 1-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "595b32f37e32331067646805c0e78f2a64e84595",
+  "prompts": {},
+  "sessions": {
+    "s_27c4916bcfa942": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "268f843b-4dfb-4e79-af6f-437415c83cdb",
+        "model": "unknown"
+      },
+      "human_author": "alif16syafri <14261223+alif16syafri@users.noreply.github.com>"
+    }
+  }
+}
