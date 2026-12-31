@@ -1,0 +1,170 @@
+/* Tokens for Tailwind v4. Gray on purpose: fill the roles for each brand. */
+@import 'tailwindcss';
+
+/* From npm: @fontsource-variable/google-sans, OFL-1.1. The bundler puts the font
+   files in your own build, so no request goes to another company. */
+@import '@fontsource-variable/google-sans';
+
+/* <html data-appearance="system | light | dark">. Without it: system. */
+@custom-variant dark {
+  &:where([data-appearance='dark'] *) {
+    @slot;
+  }
+  @media (prefers-color-scheme: dark) {
+    &:where(:root:not([data-appearance='light']) *) {
+      @slot;
+    }
+  }
+}
+/* In em, so large text counts as a small screen.
+   roomy: high enough for a bar that stays. floating: also wide enough for what
+   floats. wide: room for a list and what it opens. */
+@custom-variant roomy (@media (min-height: 30em));
+@custom-variant floating (@media (min-height: 30em) and (min-width: 20em));
+@custom-variant wide (@media (min-width: 64em) and (min-height: 30em));
+
+:root {
+  color-scheme: light dark;
+
+  /* light, dark. See color.md for what each is for. */
+  --page: light-dark(oklch(0.966 0 0), oklch(0.19 0 0));
+  --surface: light-dark(oklch(1 0 0), oklch(0.24 0 0));
+  --muted: light-dark(oklch(0.93 0 0), oklch(0.285 0 0));
+  --ink: light-dark(oklch(0.23 0 0), oklch(0.95 0 0));
+  --ink-soft: light-dark(oklch(0.46 0 0), oklch(0.785 0 0));
+  --line: light-dark(oklch(0.86 0 0), oklch(0.345 0 0));
+  --field-line: light-dark(oklch(0.585 0 0), oklch(0.64 0 0));
+  --primary: light-dark(oklch(0.45 0 0), oklch(0.77 0 0));
+  --on-primary: light-dark(oklch(1 0 0), oklch(0.23 0 0));
+  --primary-soft: light-dark(oklch(0.92 0 0), oklch(0.335 0 0));
+  --danger: light-dark(oklch(0.38 0 0), oklch(0.87 0 0));
+  --on-danger: light-dark(oklch(1 0 0), oklch(0.19 0 0));
+  /* Delete the ones that the app does not need. */
+  --good: light-dark(oklch(0.46 0 0), oklch(0.78 0 0));
+  --warning: light-dark(oklch(0.46 0 0), oklch(0.78 0 0));
+  --waiting: light-dark(oklch(0.46 0 0), oklch(0.78 0 0));
+
+  --radius: 8px;
+  --floating-shadow: 0 0 0 1px var(--line), 0 8px 24px rgb(0 0 0 / 0.18);
+
+  /* The one key number of a page. */
+  --number: 2rem;
+  --number-leading: 1.25;
+
+  /* Room for the bars. */
+  --bar: calc(56px + env(safe-area-inset-top));
+  --page-end: max(40px, calc(env(safe-area-inset-bottom) + 16px));
+}
+@media (min-width: 40rem) {
+  :root {
+    --number: 2.5rem;
+    --number-leading: 1.2;
+  }
+}
+:root[data-appearance='light'] {
+  color-scheme: light;
+}
+:root[data-appearance='dark'] {
+  color-scheme: dark;
+}
+/* The page stays clear of the floating bar, and of the side navigation. */
+@variant floating {
+  :root:has([data-slot='bottom-bar']) {
+    --bar-height: calc(42px + 1.25rem + max(16px, env(safe-area-inset-bottom)));
+    --page-end: calc(var(--bar-height) + 24px);
+  }
+}
+@variant wide {
+  body:has([data-slot='side-nav']) {
+    padding-left: 224px;
+  }
+}
+
+@theme inline {
+  --font-sans: 'Google Sans Variable', system-ui, sans-serif;
+
+  /* The whole scale. Other sizes and weights are off, so text-lg does nothing. */
+  --text-*: initial;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.25rem;
+  --text-base: 1rem;
+  --text-base--line-height: 1.5rem;
+  --text-title: 1.25rem;
+  --text-title--line-height: 1.75rem;
+  --text-title--font-weight: 600;
+  --text-number: var(--number);
+  --text-number--line-height: var(--number-leading);
+  --text-number--font-weight: 700;
+  --font-weight-*: initial;
+  --font-weight-normal: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* In px, so text grows with the system and gaps and icons do not. */
+  --spacing: 4px;
+
+  --color-*: initial;
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-muted: var(--muted);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-line: var(--line);
+  --color-field-line: var(--field-line);
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-primary-soft: var(--primary-soft);
+  --color-danger: var(--danger);
+  --color-on-danger: var(--on-danger);
+  --color-good: var(--good);
+  --color-warning: var(--warning);
+  --color-waiting: var(--waiting);
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  /* One corner size: every rounded-* class except rounded-full. */
+  --radius-*: initial;
+  --radius-sm: var(--radius);
+  --radius-md: var(--radius);
+  --radius-lg: var(--radius);
+
+  --shadow-*: initial;
+  --shadow-floating: var(--floating-shadow);
+
+  --animate-breathe: breathe 1.2s ease-in-out infinite alternate;
+  @keyframes breathe {
+    to {
+      opacity: 0.55;
+    }
+  }
+}
+
+@layer base {
+  * {
+    border-color: var(--line);
+  }
+  body {
+    background: var(--page);
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+  }
+  :focus-visible {
+    outline: 3px solid var(--ink);
+    outline-offset: 2px;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  /* What gets the focus stops clear of the bars. */
+  html {
+    scroll-padding-block: calc(var(--bar) + 20px) var(--page-end);
+  }
+}
+
+/* The words in a row that wraps. What stands on the right moves below them when
+   there is no room. */
+@utility row-text {
+  flex: 1 1 5rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
